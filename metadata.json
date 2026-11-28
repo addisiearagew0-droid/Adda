@@ -1,0 +1,6 @@
+{
+  "name": "የድምጽ ረዳት",
+  "description": "Amharic accessibility voice assistant for calls, SMS, app launching, device controls, and spoken feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

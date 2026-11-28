@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">የድምጽ ረዳት</string>
+    <string name="status_ready">ዝግጁ ነው።</string>
+    <string name="status_listening">በማዳመጥ ላይ</string>
+    <string name="status_speaking">በማንበብ ላይ</string>
+    <string name="status_ready_badge">ዝግጁ</string>
+    <string name="mic_speak">ተናገር</string>
+    <string name="mic_listening">አዳምጥ...</string>
+    <string name="shake_hint">ስልኩን በመወዝወዝም መቀስቀስ ይቻላል</string>
+    <string name="action_read_sms">መልዕክት አንብብ</string>
+    <string name="action_help">እርዳታ</string>
+    <string name="action_settings">ቅንብሮች</string>
+    <string name="action_cancel">ሰርዝ</string>
+    <string name="action_send_sms">ላክ (አዎ)</string>
+    <string name="settings_title">የድምጽ ረዳት ቅንብሮች</string>
+    <string name="help_title">የትዕዛዝ ምሳሌዎች እና ድጋፍ</string>
+</resources>
